@@ -1,7 +1,7 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-02-08 07:45:01" Modified_Date="2025-12-31 14:42:27" Creator="toddw" Comments="" ID="de6b2f512cbf9a22251c48beedf24f5a">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-02-08 07:45:01" Modified_Date="2026-01-01 12:23:40" Creator="toddw" Comments="" ID="33cf772e8372a0d87443cad5c9cd4c2b">
   <Library_General_Settings>
     <Package_File_Name>CIF_Foundation_lib_Fix_NI_gRPC_Path</Package_File_Name>
-    <Library_Version>1.0.0.7</Library_Version>
+    <Library_Version>1.1.0.9</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>..\src</Library_Source_Folder>
     <Library_Output_Folder>..\..\builds\VIPM</Library_Output_Folder>
@@ -33,11 +33,12 @@
 To simplify deployment across multiple targets this places the dll at a standard location and updates all the paths for that new location. 
 
 If you get an error 8 during installation it indicates a file permissions error.  To fix this on Winows create a directory in C:\Program Files\NI\Libraries with full write access for all users.  
-Do a similar task on Linux with path /usr/local/natinst/lib/</Description>
+
+This does not install the .so for Linux.  Instead this is done with a separate installer (cif-fixnigrpcpath).  This approach better supports running on targets without a LV dev environment.  </Description>
       <Copyright/>
       <Packager>DOME Automation</Packager>
       <URL/>
-      <Release_Notes>Fix the path for the gRPC dll to use a fixed location to support multiple targets and builds.  </Release_Notes>
+      <Release_Notes>Removed .so copy for linux (now in separate installer)</Release_Notes>
     </Description>
     <Destinations>
       <Toolkit_VIs>
