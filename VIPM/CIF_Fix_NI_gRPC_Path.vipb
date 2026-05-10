@@ -1,7 +1,7 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-02-08 07:45:01" Modified_Date="2026-01-01 12:23:40" Creator="toddw" Comments="" ID="33cf772e8372a0d87443cad5c9cd4c2b">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-02-08 07:45:01" Modified_Date="2026-05-10 17:15:05" Creator="toddw" Comments="" ID="c409cc2c6d018ec8f8cfc5f1a4c08765">
   <Library_General_Settings>
     <Package_File_Name>CIF_Foundation_lib_Fix_NI_gRPC_Path</Package_File_Name>
-    <Library_Version>1.1.0.9</Library_Version>
+    <Library_Version>1.2.0.3</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>..\src</Library_Source_Folder>
     <Library_Output_Folder>..\..\builds\VIPM</Library_Output_Folder>
@@ -38,7 +38,7 @@ This does not install the .so for Linux.  Instead this is done with a separate i
       <Copyright/>
       <Packager>DOME Automation</Packager>
       <URL/>
-      <Release_Notes>Removed .so copy for linux (now in separate installer)</Release_Notes>
+      <Release_Notes>Update to version 1.7.0.1.  Manual update of client VI from private access needs to be done as well.  </Release_Notes>
     </Description>
     <Destinations>
       <Toolkit_VIs>
