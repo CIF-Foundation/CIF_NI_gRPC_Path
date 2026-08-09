@@ -20,3 +20,7 @@
 __pycache__/
 *.py[cod]
 *$py.class
+
+# IPK build staging and output (assembled by build_cif_fix_nigrpc_path_ipk.sh)
+Installers/staging/
+Installers/output/

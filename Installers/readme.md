@@ -1,8 +1,30 @@
-Instructions to build installers for RT (ipk) and Ubuntu (deb)
-Update the version in both control files (ipk and deb)
-In terminal run <wsl> to enter Windows Subsystem for Linux
-Copy the installers directory to the home directory <cp -r  /mnt/d/dev/Packages/Fix_NI_gRPC_Path/Installers/ ~/installers>
-Run the builds <bash ~/installers/build_deb.sh>  <bash ~/installers/build_ipk.sh>
-Copy the files back to a mounted location <cp -r  ~/installers/cif-fixnigrpcpath.0.1.1.0.ipk /mnt/d/dev/builds/installers/>
-  <cp -r  ~/installers/cif-fixnigrpcpath.0.1.1.0.deb /mnt/d/dev/builds/installers/>
-Delete the new directory <rm -rf ~/installers>
+Instructions to build installers for RT (ipk), Windows (NSIS), and Ubuntu (deb)
+
+## cif_fix_nigrpc_path_ipk (LabVIEW RT)
+
+1. Update the version in `Installers/cif_fix_nigrpc_path_ipk/CONTROL/control` when needed.
+2. Copy `liblabview_grpc_server.so` into `Installers/cif_fix_nigrpc_path_ipk/usr/local/natinst/lib/` before building (the `.so` is gitignored).
+3. Build host needs `binutils`, `tar`, `gzip`, and `python3` (e.g. `sudo apt install binutils tar gzip python3`). The build uses the bundled `Installers/opkg-utils/opkg-build` script; Ubuntu/WSL does not provide an `opkg-utils` apt package.
+4. From Windows, run:
+
+   `Installers\build_cif_fix_nigrpc_path_ipk.bat`
+
+   Or from WSL/Linux:
+
+   `bash Installers/build_cif_fix_nigrpc_path_ipk.sh`
+
+The build stages `Installers/cif_fix_nigrpc_path_ipk/`, normalizes text files to LF line endings, packages with `opkg-build`, and writes `cif-fixnigrpcpath_<version>_<arch>.ipk` to `Installers/output/`.
+
+## cif_fix_nigrpc_path Windows (NSIS)
+
+Run `Installers\Windows\build_nsis.bat`.
+
+## cif_fix_nigrpc_path_deb (Ubuntu)
+
+Update the version in `Installers/cif_fix_nigrpc_path_deb/DEBIAN/control`.
+
+From WSL/Linux:
+
+`bash Installers/build_deb.sh`
+
+The `.deb` is created in `Installers/`.
