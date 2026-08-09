@@ -1,7 +1,7 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-02-08 07:45:01" Modified_Date="2026-06-30 09:00:15" Creator="toddw" Comments="" ID="75a1a3d389bb8b902e1907c08f8ccdb3">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-02-08 07:45:01" Modified_Date="2026-07-02 13:14:13" Creator="toddw" Comments="" ID="a74f54faba2482750b911771c6dc0e57">
   <Library_General_Settings>
     <Package_File_Name>CIF_Foundation_lib_Fix_NI_gRPC_Path</Package_File_Name>
-    <Library_Version>1.2.0.7</Library_Version>
+    <Library_Version>1.2.1.9</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>..\src</Library_Source_Folder>
     <Library_Output_Folder>..\..\builds\VIPM</Library_Output_Folder>
@@ -21,8 +21,8 @@
       <Pre-Build_VI/>
       <Post-Build_VI/>
       <Pre-Install_VI/>
-      <Post-Install_VI/>
-      <Pre-Uninstall_VI/>
+      <Post-Install_VI>gRPC Fix Post-Install Custom Action.vi</Post-Install_VI>
+      <Pre-Uninstall_VI>gRPC Fix Pre-Uninstall Custom Action.vi</Pre-Uninstall_VI>
       <Post-Uninstall_VI/>
     </Custom_Action_VIs>
     <VI_Package_Configuration_File>CIF_Fix_NI_gRPC_Path.vipc</VI_Package_Configuration_File>
@@ -38,7 +38,7 @@ Licensed under the Apache License, Version 2.0. See the repository LICENSE file 
       <Copyright>Copyright 2025-2026 CIF Foundation. Licensed under the Apache License, Version 2.0.</Copyright>
       <Packager>DOME Automation</Packager>
       <URL/>
-      <Release_Notes>Updated license information.</Release_Notes>
+      <Release_Notes>Add pre-post build actions.</Release_Notes>
     </Description>
     <Destinations>
       <Toolkit_VIs>

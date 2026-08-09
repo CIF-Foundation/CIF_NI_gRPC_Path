@@ -1,3 +1,4 @@
+#!/bin/sh
 # Set permissions for the gRPC library
 chmod 777 /usr/local/natinst/lib/liblabview_grpc_server.so
 chmod 777 /usr/local/natinst/lib/feature_config.ini
