@@ -1,0 +1,17 @@
+# Linux/WSL build and package files must stay LF. Windows autocrlf
+# otherwise checks them out as CRLF, and WSL then fails with
+# "/usr/bin/env: 'bash\r': No such file or directory".
+*.sh text eol=lf
+*.py text eol=lf
+Installers/opkg-utils/opkg-build text eol=lf
+
+# Maintainer scripts and control metadata for IPK/deb packages
+**/control text eol=lf
+**/postinst text eol=lf
+**/preinst text eol=lf
+**/prerm text eol=lf
+**/postrm text eol=lf
+**/DEBIAN/** text eol=lf
+
+# Deployed Linux/RT config
+*.ini text eol=lf

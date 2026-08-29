@@ -19,7 +19,8 @@ rem Translate the Windows repo path to a path WSL can use, e.g. /mnt/d/dev/Packa
 for /f "usebackq delims=" %%I in (`wsl wslpath -a "%REPO_DIR%"`) do set "WSL_REPO=%%I"
 
 echo Building cif_fix_nigrpc_path_ipk via WSL...
-wsl bash -lc "cd '%WSL_REPO%/Installers' && chmod +x build_cif_fix_nigrpc_path_ipk.sh build_ipk.sh opkg-utils/opkg-build normalize_ipk_line_endings.py && ./build_cif_fix_nigrpc_path_ipk.sh"
+rem Invoke via bash (not ./script) and strip CR so Windows autocrlf checkouts still run in WSL.
+wsl bash -lc "cd '%WSL_REPO%/Installers' && sed -i 's/\r$//' build_cif_fix_nigrpc_path_ipk.sh build_ipk.sh normalize_ipk_line_endings.py opkg-utils/opkg-build && chmod +x build_cif_fix_nigrpc_path_ipk.sh build_ipk.sh opkg-utils/opkg-build normalize_ipk_line_endings.py && bash ./build_cif_fix_nigrpc_path_ipk.sh"
 if errorlevel 1 (
   echo Error: IPK build failed.
   exit /b 1

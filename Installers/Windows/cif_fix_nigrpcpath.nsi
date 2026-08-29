@@ -4,7 +4,7 @@
 !include "MUI2.nsh"
 
 !define PRODUCT_NAME "CIF Fix NI gRPC Path"
-!define PRODUCT_VERSION "0.1.1.0"
+!define PRODUCT_VERSION "0.1.2.0"
 !define PACKAGE_NAME "cif-fixnigrpcpath"
 !define PRODUCT_PUBLISHER "Dome Automation"
 !define PRODUCT_UNINST_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\CIF_Fix_NI_gRPC_Path"

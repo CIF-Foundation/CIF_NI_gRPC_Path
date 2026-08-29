@@ -14,6 +14,6 @@ if errorlevel 1 (
   exit /b 1
 )
 
-echo Successfully created cif-fixnigrpcpath-0.1.1.0.exe
+echo Successfully created cif-fixnigrpcpath-0.1.2.0.exe
 popd
 endlocal

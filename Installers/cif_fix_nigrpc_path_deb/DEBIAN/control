@@ -1,5 +1,5 @@
 Package: cif-fixnigrpcpath
-Version: 0.1.1.0
+Version: 0.1.2.0
 Architecture: amd64
 Maintainer: todd.walter@domeautomation.com
 Description: This installs the NI gRPC library in a fixed location to support CIF builds.
